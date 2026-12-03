@@ -1,16 +1,18 @@
-## Hi there 👋
+# TallyBox — free online tools, all in one box
 
-<!--
-**tallyboxteam/tallyboxteam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Website:** https://tallybox.online
 
-Here are some ideas to get you started:
+TallyBox is a free and growing library of online tools that run inside your browser — files and data are never uploaded.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Popular tools
+- [Compress PDF](https://tallybox.online/compress-pdf/) · [Merge PDF](https://tallybox.online/merge-pdf/) · [Sign PDF](https://tallybox.online/sign-pdf/) · [PDF to Text](https://tallybox.online/pdf-to-text/)
+- [Image Compressor](https://tallybox.online/image-compressor/) · [Image Resizer](https://tallybox.online/image-resizer/)
+- [Word Counter](https://tallybox.online/word-counter/) · [Percentage Calculator](https://tallybox.online/percentage-calculator/)
+- [Amazon FBA Profit Calculator](https://tallybox.online/amazon-fba-profit-calculator/) · [ACoS & TACoS Calculator](https://tallybox.online/acos-calculator/)
+
+## Why TallyBox
+- Private by design: processing happens on your device
+- Free, no sign-up, no watermarks
+- New tools every week — 1,000+ planned
+
+Guides: https://tallybox.online/guides/
